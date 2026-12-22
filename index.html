@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>WEBKIT HOST PS4 HEN KIRZHI GAMES (5.05 - 14.02)</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #090d16;
+    background-image: url('bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    position: relative;
+  }
+  /* Judul di Pojok Kiri Atas */
+  .judul-kiri {
+    position: absolute;
+    top: 30px;
+    left: 40px;
+    text-align: left;
+    line-height: 1.1;
+    z-index: 10;
+  }
+  .judul-atas {
+    display: block;
+    font-size: 36px;
+    font-weight: 800;
+    color: #ffcc00;
+    text-shadow: 2px 2px 6px #000000;
+  }
+  .judul-bawah {
+    display: block;
+    font-size: 36px;
+    font-weight: 800;
+    color: #00e5ff;
+    text-shadow: 2px 2px 6px #000000;
+  }
+  /* Tombol Subscribe di Pojok Kanan Atas */
+  .support-kanan {
+    position: absolute;
+    top: 35px;
+    right: 40px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #00e5ff;
+    text-shadow: 2px 2px 4px #000000;
+    z-index: 10;
+  }
+  .support-kanan a {
+    color: #ff1744;
+    text-decoration: none;
+    background: rgba(0, 0, 0, 0.65);
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #ff1744;
+  }
+  /* Status Eksploit di Bawah Logo Tengah */
+  #msgs {
+    position: absolute;
+    bottom: 135px;
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: #ffffff;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 8px #000000;
+    pointer-events: none;
+    z-index: 1;
+  }
+  /* Kredit di Bagian Paling Bawah */
+  .kredit-bawah {
+    position: absolute;
+    bottom: 30px;
+    width: 100%;
+    text-align: center;
+    font-size: 16px;
+    color: #b0bec5;
+    text-shadow: 1px 1px 4px #000000;
+    z-index: 10;
+  }
+  .kredit-bawah a {
+    color: #00e5ff;
+    text-decoration: none;
+    margin: 0 8px;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<script>
+var uaFull = navigator.userAgent;
+var match = uaFull.match(/PlayStation 4[ /]([\d.]+)/i);
+var isPS4 = match !== null;
+var fwVersion = isPS4 ? match[1] : "Tidak Diketahui";
+var fwNum = parseFloat(fwVersion);
+
+function onScriptError() {
+    msgs.innerHTML = "FILE TIDAK DITEMUKAN! - HAPUS DATA BROWSER & MUAT ULANG CACHE...";
+}
+
+if (!isPS4) {
+    document.addEventListener("DOMContentLoaded", () => {
+        msgs.innerHTML = "SUPPORT FIRMWARE 5.05 SAMPAI 14.02";
+    });
+} else {
+    if (window.applicationCache.status == '0') {
+        if (fwNum == 5.05 || fwNum == 5.07) {
+            window.location.replace("cache505.html");
+        } else if (fwNum >= 7.00 && fwNum <= 8.52) {
+            window.location.replace("cache700.html");
+        } else if (fwNum >= 9.00 && fwNum <= 14.02) {
+            window.location.replace("cachewobkot.html");
+        } else {
+            document.addEventListener("DOMContentLoaded", () => {
+                msgs.innerHTML = 'FIRMWARE TIDAK DIDUKUNG: <span style="color: #ff3d00;">' + fwVersion + '</span>';
+            });
+        }
+    } else {
+        if (fwNum == 5.05 || fwNum == 5.07) {
+            var script = document.createElement('script');
+            script.src = "505/exploit.js";
+            script.onerror = onScriptError;
+            document.head.appendChild(script);
+        }
+        else if (fwNum >= 7.00 && fwNum <= 8.52) {
+            var script = document.createElement('script');
+            script.type = 'module';
+            script.src = "700/alert.js";
+            script.onerror = onScriptError;
+            document.head.appendChild(script);
+        }
+        else if (fwNum >= 9.00 && fwNum <= 14.02) {
+            var script = document.createElement('script');
+            script.src = "wobkot/main.js";
+            script.onerror = onScriptError;
+            document.head.appendChild(script);
+        }
+    }
+}
+</script>
+
+<div class="judul-kiri">
+  <span class="judul-atas">WEBKIT HOST PS4 HEN</span>
+  <span class="judul-bawah">KIRZHI GAMES</span>
+</div>
+
+<div class="support-kanan">
+  SUBSCRIBE: <a href="https://youtube.com" target="_blank">KIRZHI GAMES YOUTUBE</a>
+</div>
+
+<div id="msgs">MEMUAT GOLDHEN V2.4B19.2... MOHON TUNGGU</div>
+
+<div class="kredit-bawah">
+  SPECIAL THANKS :<a href="https://github.com/gamerhack" target="_blank">Gamerhack</a><a href="https://github.com/ufm42" target="_blank">ufm42</a><a href="https://ko-fi.com/sistro" target="_blank">SiSTR0</a><a href="https://github.com/Al-Azif" target="_blank">Al-Azif</a><a href="https://github.com/kmeps4" target="_blank">Kameleon</a><a href="https://github.com/ChendoChap" target="_blank">ChendoChap</a><a href="https://github.com/theofficialflow" target="_blank">TheFlow</a><a href="https://github.com/saudid0s" target="_blank">SaudiDos</a>
+</div>
+
+</body>
+</html>
