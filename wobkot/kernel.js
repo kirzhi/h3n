@@ -625,7 +625,7 @@ async function kernel_main() {
     try {
       const su = fn.setuid.invoke(0);
       if (su === 0) {
-        logger.info('Already jailbroken -- skip exploit');
+        logger.info('HEN sudah aktif');
         if (typeof hostAlready === 'function') hostAlready();
         return;
       }

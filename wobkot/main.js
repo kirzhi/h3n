@@ -36,18 +36,18 @@ const logger = {
 
 function hostOk() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "GoldHEN v2.4b19.2 Loaded ...";
+  if (m) m.innerHTML = "GoldHEN v2.4b19.2 BERHASIL AKTIF...";
 }
 function hostFail() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) {
-    m.innerHTML = "Failed to Load! Restart Your Console ...";
+    m.innerHTML = "GAGAL ! RESTART CONSOLE PS4 ...";
     m.style.color = "yellow";
   }
 }
 function hostAlready() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "GoldHEN is Already Loaded ...";
+  if (m) m.innerHTML = "GoldHEN SUDAH AKTIF ...";
 }
 
 window.onerror = function (message, source, line, column, error) {
