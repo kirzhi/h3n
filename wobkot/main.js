@@ -36,12 +36,12 @@ const logger = {
 
 function hostOk() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "GoldHEN v2.4b19.2 BERHASIL AKTIF...";
+  if (m) m.innerHTML = "GoldHEN v2.4b19.3 BERHASIL AKTIF ...";
 }
 function hostFail() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) {
-    m.innerHTML = "GAGAL ! RESTART CONSOLE PS4 ...";
+    m.innerHTML = "GAGAL! Restart PS4 dan Ulangi ...";
     m.style.color = "yellow";
   }
 }

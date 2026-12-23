@@ -1,11 +1,12 @@
-CACHE MANIFEST 
-# v1.0 - Kirzhi Games
+CACHE MANIFEST
+# v2.4b19.3 - 23/12/2026
 
-CACHE: 
-bg.jpg
-goldhen_2.4b19.2.bin
+CACHE:
+GoldHEN.svg
+style.css
+goldhen_2.4b19.3.bin
 index.html
 505/exploit.js
 
-NETWORK: 
+NETWORK:
 *

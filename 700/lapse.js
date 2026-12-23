@@ -1876,15 +1876,15 @@ function runPayload(path) {
 }
 
 function hostFail() {
-    msgs.innerHTML = "GAGAL ! Restart Console PS4 ...";
+    msgs.innerHTML = GAGAL! Restart PS4 dan Ulangi ...";
     msgs.style.color = "yellow";
 }
 
 kexploit().then(() => {
     setTimeout(() => {
         try {
-            runPayload("./goldhen_2.4b19.2.bin");
-            msgs.innerHTML = "GoldHEN v2.4b19.2 BERHASIL AKTIF ...";
+            runPayload("./goldhen_2.4b19.3.bin");
+            msgs.innerHTML = "GoldHEN v2.4b19.3 BERHASIL AKTIF ...";
         } catch (e) {
             hostFail();
         }
